@@ -1,0 +1,17 @@
+{
+  "name": "vektorinox",
+  "version": "1.1.2",
+  "description": "",
+  "main": "src/vektor.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "vector,printing,tools,array,list,manipulation,wrangling"
+  ],
+  "author": "christian.campos.developer",
+  "license": "Apache 2.0",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
